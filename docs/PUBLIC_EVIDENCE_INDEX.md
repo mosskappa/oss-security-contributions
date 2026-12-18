@@ -1,13 +1,13 @@
 # Contribution Sources
 
-Updated: **2026-11-19**.
+Updated: **2026-12-18**.
 
 Project advisories, pull requests, commits, and acknowledgements supporting the
 [contribution ledger](CREDIT_LEDGER.md).
 
 ## Published GitHub Advisories
 
-These 14 distinct GHSA records credit `mosskappa` as **9 Reporter, 2 Finder,
+These 17 distinct GHSA records credit `mosskappa` as **12 Reporter, 2 Finder,
 and 3 Analyst**. Dates below are the project advisory publication dates.
 
 | Project | Public ID | Evidence URL | Source detail |
@@ -21,6 +21,9 @@ and 3 Analyst**. Dates below are the project advisory publication dates.
 | runc | `CVE-2026-41579` / `GHSA-xjvp-4fhw-gc47` | https://github.com/opencontainers/runc/security/advisories/GHSA-xjvp-4fhw-gc47 | Published 2026-06-13; credits `mosskappa` as Reporter and explicitly identifies Junyi as a later reporter. |
 | container-libs | `CVE-2025-11395` / `GHSA-3gcv-x57j-xqxv` | https://github.com/podman-container-tools/container-libs/security/advisories/GHSA-3gcv-x57j-xqxv | Published 2026-09-17; credits `mosskappa` as one of several Reporters. |
 | Buildah copier Go package | `CVE-2026-79705` / `GHSA-3528-5p26-cf44` | https://github.com/podman-container-tools/buildah/security/advisories/GHSA-3528-5p26-cf44 | Published 2026-09-17; credits `mosskappa` as Reporter. The advisory covers external package use and excludes Buildah itself. |
+| Kargo | `GHSA-c7rh-5f8r-rcxv` | https://github.com/akuity/kargo/security/advisories/GHSA-c7rh-5f8r-rcxv | Published 2026-12-04 as High severity; credits `mosskappa` as Reporter. The maintainers did not request a CVE. |
+| rattler | `CVE-2026-53956` / `GHSA-h672-p7h7-97v9` | https://github.com/conda/rattler/security/advisories/GHSA-h672-p7h7-97v9 | Published 2026-06-02; credits `mosskappa` as Reporter. |
+| rattler | `GHSA-xj39-m46x-hwpv` | https://github.com/conda/rattler/security/advisories/GHSA-xj39-m46x-hwpv | Published 2026-12-16; credits `mosskappa` as Reporter. |
 | kgateway | `CVE-2026-102688` / `GHSA-36fr-64g3-wqx4` | https://github.com/kgateway-dev/kgateway/security/advisories/GHSA-36fr-64g3-wqx4 | Published 2026-08-11; credits `mosskappa` as Finder. |
 | Buildah | `CVE-2026-44517` / `GHSA-49p4-px3h-rq49` | https://github.com/podman-container-tools/buildah/security/advisories/GHSA-49p4-px3h-rq49 | Published 2026-06-12; credits `mosskappa` and another contributor as Finders. |
 | crun | `CVE-2026-47766` / `GHSA-7vwr-4279-7gq5` | https://github.com/containers/crun/security/advisories/GHSA-7vwr-4279-7gq5 | Published 2026-05-27; credits `mosskappa` as Analyst and documents analysis of the affected behavior. |
@@ -30,7 +33,7 @@ and 3 Analyst**. Dates below are the project advisory publication dates.
 ## GStreamer Reporting Acknowledgements
 
 The Red Hat pages below identify the reporter, in addition to documenting the
-underlying CVE. These five CVEs are separate from the 14 GHSA records above.
+underlying CVE. These five CVEs are separate from the 17 GHSA records above.
 
 | Project | Public ID | Evidence URL | Source detail |
 |---|---|---|---|
@@ -53,8 +56,8 @@ underlying CVE. These five CVEs are separate from the 14 GHSA records above.
 | Linux kernel ksmbd SID validation | `69f030cf95488ae1186c72ac8c66fd279664ea7f` | https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=69f030cf95488ae1186c72ac8c66fd279664ea7f | Upstream signed-off commit identifies Junyi as author of the SID-validation fix. |
 | Linux kernel ksmbd reconnect lifetime | `3515503322f4819277091839eed46b695096aca5` | https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=3515503322f4819277091839eed46b695096aca5 | Upstream signed-off commit identifies Junyi as author of the durable-reconnect lifetime fix. |
 | Linux kernel ksmbd SID validation | `CVE-2026-64138` | https://kernel.googlesource.com/pub/scm/linux/security/vulns/+/532b7a5822a5879693dafb0e357333cf92f8271b/cve/published/2026/CVE-2026-64138.mbox | Linux CVE record links the SID-validation issue to its original upstream fix and stable backports. |
-| Linux kernel 6.6 stable | `6.6.160` (2026-10-21) | https://lists.openwall.net/linux-kernel/2026/10/21/903 | Greg Kroah-Hartman's stable release announcement lists Junyi Liu as author of the ksmbd SID-validation fix (CVE-2026-64138). |
-| Linux kernel 6.1 stable | `6.1.191` (2026-10-30) | https://lists.openwall.net/linux-kernel/2026/10/30/1507 | Greg Kroah-Hartman's stable release announcement lists Junyi Liu as author of the ksmbd SID-validation fix (CVE-2026-64138). |
+| Linux kernel 6.6 stable | `CVE-2026-64138` / `6.6.160` (2026-10-21) | https://lists.openwall.net/linux-kernel/2026/10/21/903 | Greg Kroah-Hartman's stable release announcement lists Junyi Liu as author of the ksmbd SID-validation fix (CVE-2026-64138). |
+| Linux kernel 6.1 stable | `CVE-2026-64138` / `6.1.191` (2026-10-30) | https://lists.openwall.net/linux-kernel/2026/10/30/1507 | Greg Kroah-Hartman's stable release announcement lists Junyi Liu as author of the ksmbd SID-validation fix (CVE-2026-64138). |
 | Linux kernel ksmbd reconnect lifetime | `CVE-2026-64016` | https://kernel.googlesource.com/pub/scm/linux/security/vulns/+/532b7a5822a5879693dafb0e357333cf92f8271b/cve/published/2026/CVE-2026-64016.mbox | Linux CVE record links the reconnect lifetime issue to its original upstream fix and stable backports. |
 | Shipwright | `shipwright-io/website#228` | https://github.com/shipwright-io/website/issues/228 | Maintainer acknowledgement of the original security report in the project's hardening-guidance issue. |
 

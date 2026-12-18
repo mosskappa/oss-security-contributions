@@ -2,9 +2,9 @@
 
 **Junyi Liu** · [mosskappa](https://github.com/mosskappa)
 
-Updated: **2026-11-19**.
+Updated: **2026-12-18**.
 
-Published GitHub advisories credit Junyi Liu as **Reporter in nine records,
+Published GitHub advisories credit Junyi Liu as **Reporter in twelve records,
 Finder in two, and Analyst in three**. This ledger also includes GStreamer
 reporting acknowledgements, upstream fixes, and maintainer credits.
 
@@ -13,7 +13,7 @@ pull requests, commits, and acknowledgements.
 
 ## Public Reporter Credits
 
-This section contains nine GitHub advisory credits and five separate GStreamer
+This section contains twelve GitHub advisory credits and five separate GStreamer
 CVE reporting acknowledgements from Red Hat.
 
 | Project | Public ID | Role | Contribution |
@@ -27,6 +27,9 @@ CVE reporting acknowledgements from Red Hat.
 | runc | `CVE-2026-41579` / `GHSA-xjvp-4fhw-gc47` | Reporter | Reported a rootfs device-directory symlink-handling issue; the advisory identifies Junyi as one of the later reporters. |
 | container-libs | `CVE-2025-11395` / `GHSA-3gcv-x57j-xqxv` | Reporter | Reported an archive-extraction boundary issue affecting specific import paths; credited alongside other reporters. |
 | Buildah copier Go package | `CVE-2026-79705` / `GHSA-3528-5p26-cf44` | Reporter | Reported an archive-extraction boundary issue in external uses of the copier package; Buildah itself is not affected by this advisory. |
+| Kargo | `GHSA-c7rh-5f8r-rcxv` | Reporter | Reported rendered-resource file names escaping the manifest output directory in the `helm-template` and `kustomize-build` promotion steps; published as High severity (CVSS v4 7.9). |
+| rattler | `CVE-2026-53956` / `GHSA-h672-p7h7-97v9` | Reporter | Reported a package-cache path traversal through conda package build strings. |
+| rattler | `GHSA-xj39-m46x-hwpv` | Reporter | Reported package-cache reuse of unverified entries for later SHA256-pinned installs, defeating the checksum pin. |
 | GStreamer gst-plugins-bad AV1 parser | `CVE-2026-52718` | Reporter | Reported byte/bit unit confusion in AV1 parser handling; acknowledged by Red Hat. |
 | GStreamer gst-plugins-bad VA JPEG decoder | `CVE-2026-52719` | Reporter | Reported insufficient JPEG segment-length validation; acknowledged by Red Hat. |
 | GStreamer gst-plugins-bad rfbsrc/librfb | `CVE-2026-52720` | Reporter | Reported incorrect rectangle-boundary validation; acknowledged by Red Hat. |
