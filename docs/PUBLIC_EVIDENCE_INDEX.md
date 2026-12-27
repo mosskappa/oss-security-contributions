@@ -1,13 +1,13 @@
 # Contribution Sources
 
-Updated: **2026-12-18**.
+Updated: **2026-12-27**.
 
 Project advisories, pull requests, commits, and acknowledgements supporting the
 [contribution ledger](CREDIT_LEDGER.md).
 
 ## Published GitHub Advisories
 
-These 17 distinct GHSA records credit `mosskappa` as **12 Reporter, 2 Finder,
+These 18 distinct GHSA records credit `mosskappa` as **13 Reporter, 2 Finder,
 and 3 Analyst**. Dates below are the project advisory publication dates.
 
 | Project | Public ID | Evidence URL | Source detail |
@@ -24,6 +24,7 @@ and 3 Analyst**. Dates below are the project advisory publication dates.
 | Kargo | `GHSA-c7rh-5f8r-rcxv` | https://github.com/akuity/kargo/security/advisories/GHSA-c7rh-5f8r-rcxv | Published 2026-12-04 as High severity; credits `mosskappa` as Reporter. The maintainers did not request a CVE. |
 | rattler | `CVE-2026-53956` / `GHSA-h672-p7h7-97v9` | https://github.com/conda/rattler/security/advisories/GHSA-h672-p7h7-97v9 | Published 2026-06-02; credits `mosskappa` as Reporter. |
 | rattler | `GHSA-xj39-m46x-hwpv` | https://github.com/conda/rattler/security/advisories/GHSA-xj39-m46x-hwpv | Published 2026-12-16; credits `mosskappa` as Reporter. |
+| OpenEBS dynamic-localpv-provisioner | `GHSA-xx47-chxj-76v9` | https://github.com/openebs/dynamic-localpv-provisioner/security/advisories/GHSA-xx47-chxj-76v9 | Published 2026-12-22 as High severity; credits `mosskappa` as Reporter. No CVE was listed as of 2026-12-27. |
 | kgateway | `CVE-2026-102688` / `GHSA-36fr-64g3-wqx4` | https://github.com/kgateway-dev/kgateway/security/advisories/GHSA-36fr-64g3-wqx4 | Published 2026-08-11; credits `mosskappa` as Finder. |
 | Buildah | `CVE-2026-44517` / `GHSA-49p4-px3h-rq49` | https://github.com/podman-container-tools/buildah/security/advisories/GHSA-49p4-px3h-rq49 | Published 2026-06-12; credits `mosskappa` and another contributor as Finders. |
 | crun | `CVE-2026-47766` / `GHSA-7vwr-4279-7gq5` | https://github.com/containers/crun/security/advisories/GHSA-7vwr-4279-7gq5 | Published 2026-05-27; credits `mosskappa` as Analyst and documents analysis of the affected behavior. |
@@ -33,7 +34,7 @@ and 3 Analyst**. Dates below are the project advisory publication dates.
 ## GStreamer Reporting Acknowledgements
 
 The Red Hat pages below identify the reporter, in addition to documenting the
-underlying CVE. These five CVEs are separate from the 17 GHSA records above.
+underlying CVE. These five CVEs are separate from the 18 GHSA records above.
 
 | Project | Public ID | Evidence URL | Source detail |
 |---|---|---|---|
